@@ -1,3 +1,5 @@
+# dfa implementation to check if a binary string has an even number of 0's and 1's
+
 def dfa(string):
     state = 0
     for ch in string:
